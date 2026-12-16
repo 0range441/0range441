@@ -31,12 +31,20 @@
   <p><code>Python 3.9+</code> · <code>Firefox BiDi</code> · <code>Windows</code></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+  <a href="https://github.com/0range441/client-hunter"><img src="assets/client-hunter.png" alt="ClientHunter" width="100%"></a>
+  <h3><a href="https://github.com/0range441/client-hunter">ClientHunter</a></h3>
+  <p>Ищет малый бизнес без сайта в малых городах России по OpenStreetMap. Аудитор перепроверяет лиды свежими данными OSM; сверху — Tkinter-панель с карточками, поиском и статусами.</p>
+  <p><code>Python</code> · <code>Tkinter</code> · <code>OpenStreetMap</code></p>
+</td>
+</tr>
 </table>
 
 ## Стек
 
 - **C# / .NET Framework 4.8** — настольные приложения для Windows, WinForms.
-- **Python** — автоматизация и скрипты.
+- **Python** — автоматизация, Tkinter и OpenStreetMap.
 - **Node.js / JavaScript** — веб и небольшие утилиты.
 - **C++ · Java · Rust** — учусь и пробую инструменты для обратной разработки.
 
